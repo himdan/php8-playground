@@ -1,0 +1,34 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build with Make",
+            "type": "shell",
+            "command": "make",
+            "args": [
+                "up" 
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}" // Runs make in the root directory
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always" // Always show the terminal output
+            },
+        },
+        {
+            "label": "Clean with Make",
+            "type": "shell",
+            "command": "make",
+            "args": [
+                "down"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            }
+        }
+    ]
+}
