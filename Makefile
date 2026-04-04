@@ -4,5 +4,5 @@ up:
 	docker compose up -d
 down:
 	docker compose down 
-shell-cli:
+shell-cli: up
 	docker compose exec php-cli bash -l
