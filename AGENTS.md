@@ -38,6 +38,7 @@ vendor/bin/phpunit --filter 'Devpro\Php8playground\Tests\Dummy'
 ## Code Style Guidelines
 
 ### PHP Version & Types
+- Apply PSR-12 code standard
 - PHP 8.4+ with strict typing enforced
 - Always declare `<?php declare(strict_types=1);` at file start
 - Use strong typing: return types, parameter types, property types
@@ -68,7 +69,9 @@ vendor/bin/phpunit --filter 'Devpro\Php8playground\Tests\Dummy'
 
 ### Testing Standards
 ```php
-<?php declare(strict_types=1);
+<?php 
+
+declare(strict_types=1);
 
 namespace Devpro\Php8playground\Tests\Dummy;
 
@@ -120,4 +123,5 @@ app/
 ├── tests/         # PHPUnit test suite
 ├── composer.json  # Dependencies & scripts
 └── phpunit.xml    # PHPUnit configuration
+└── phpcs.xml      # PHP code sniffer rules configuration
 ```
