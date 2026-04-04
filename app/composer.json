@@ -4,7 +4,9 @@
     "type": "project",
     "license": "MIT",
     "scripts": {
-        "test":"php -dpcov.enabled=0 -dxdebug.mode=debug -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml tests",
+        "cs": "XDEBUG_TRIGGER=0 php -dpcov.enabled=0 -dxdebug.mode=develop -dxdebug.remote_enable=0 -dxdebug.start_with_request=trigger  ./vendor/bin/phpcs",
+        "cs-fix": "XDEBUG_TRIGGER=0  php -dpcov.enabled=0 -dxdebug.mode=develop -dxdebug.start_with_request=trigger  ./vendor/bin/phpcbf",
+        "test":"php -dpcov.enabled=0 -dxdebug.mode=develop -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml tests",
         "test:cover": "php -dpcov.enabled=1 -dxdebug.mode=develop  -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml --coverage-text",
         "test:debug":"XDEBUG_TRIGGER=1 php -dpcov.enabled=0 -dxdebug.mode=debug -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml --filter"
     },
@@ -24,6 +26,7 @@
         }
     ],
     "require-dev": {
-        "phpunit/phpunit": "^13.0"
+        "phpunit/phpunit": "^13.0",
+        "squizlabs/php_codesniffer": "^4.0"
     }
 }
