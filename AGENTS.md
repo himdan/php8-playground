@@ -35,6 +35,24 @@ vendor/bin/phpunit --filter testCanBeCreatedFromValidEmail
 vendor/bin/phpunit --filter 'Devpro\Php8playground\Tests\Dummy'
 ```
 
+### Code Style (PHP_CodeSniffer)
+```bash
+make shell-cli
+
+# Check code style against PSR-12 standard
+composer cs
+
+# Fix code style automatically
+composer cs:fix
+```
+
+#### PHP_CodeSniffer Configuration
+- Configuration file: `app/phpcs.xml`
+- Standard: PSR-12
+- Source directories: `src/` and `tests/`
+- Shows progress and sniff codes in verbose mode
+- Uses colors for better readability
+
 ## Code Style Guidelines
 
 ### PHP Version & Types
