@@ -4,8 +4,9 @@
     "type": "project",
     "license": "MIT",
     "scripts": {
+        "serve": "php -S 0.0.0.0:8080 -t public",
         "cs": "php ./vendor/bin/phpcs",
-        "cs-fix": "php ./vendor/bin/phpcbf",
+        "cs:fix": "php ./vendor/bin/phpcbf",
         "test":"php vendor/bin/phpunit -c phpunit.xml tests",
         "test:cover": "php -dpcov.enabled=1 -dxdebug.mode=develop  -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml --coverage-text",
         "test:debug":"XDEBUG_TRIGGER=1 php -dpcov.enabled=0 -dxdebug.mode=debug -dxdebug.start_with_request=trigger vendor/bin/phpunit -c phpunit.xml --filter"
